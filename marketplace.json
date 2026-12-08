@@ -1,0 +1,14 @@
+{
+  "name": "nandita-plugins",
+  "description": "Plugins made by Nandita for volunteers who teach children",
+  "owner": {
+    "name": "Nandita"
+  },
+  "plugins": [
+    {
+      "name": "lesson-planner",
+      "source": "./plugins/lesson-planner",
+      "description": "Helps volunteers shape their own lesson plan."
+    }
+  ]
+}
